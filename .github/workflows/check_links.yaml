@@ -2,6 +2,9 @@
 #
 # Runs when this script, the link checker configuration
 # or any Markdown file changes, upon a push or pull request.
+#
+# Also checks links on the 16th day of the month.
+# 16th as the first letter of the project name (Projects) is the 16th letter in the alphabet.
 name: check_links
 
 on:
@@ -15,6 +18,9 @@ on:
       - .github/workflows/check_links.yaml
       - mlc_config.json
       - '**.md'
+  schedule:
+  - cron: "0 0 16 * *"
+  workflow_dispatch:
 
 jobs:
   check_links:
