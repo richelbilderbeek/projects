@@ -9,7 +9,7 @@ arity.
 [Project NewickVector](newick_vector.md) has been developed by (sorted
 alphabetically on first name):
 
-- [Rampal Etienne](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/cocon/people/etienne/index): researcher
+- Rampal Etienne: researcher
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl/): programming
 
 [Project NewickVector](newick_vector.md) started in February 2011.

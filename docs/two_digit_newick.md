@@ -8,7 +8,7 @@ Etienne Project](rampal_etienne.md), with the goal of improving run-time speed.
 [Project TwoDigitNewick](two_digit_newick.md) has been developed by (sorted
 alphabetically on first name):
 
-- [Rampal Etienne](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/cocon/people/etienne/index): researcher
+- Rampal Etienne: researcher
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl/): programming
 
 [Project TwoDigitNewick](two_digit_newick.md) started in May 2010.

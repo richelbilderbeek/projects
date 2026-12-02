@@ -3,13 +3,13 @@
 [The Chris Wiley Project](chris_wiley.md) is a simulation that investigates
 cross-species mating for different specie densities.
 
-[The Chris Wiley Project](chris_wiley.md) has been developed for [Chris
-Wiley](http://www.nbb.cornell.edu/shaw%20lab/wiley/wiley.html).
+[The Chris Wiley Project](chris_wiley.md) has been developed for Chris
+Wiley.
 
 [The Chris Wiley Project](chris_wiley.md) has been developed by (sorted
 alphabetically on first name):
 
-- [Chris Wiley](http://www.nbb.cornell.edu/shaw%20lab/wiley/wiley.html): researcher
+- Chris Wiley: researcher
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl): programming
 
 [The Chris Wiley Project](chris_wiley.md) was developed from about the 11th of

@@ -11,8 +11,8 @@ administrators and participants can log in and do game theory experiments.
 
 [GTST](gtst.md) has been developed by (sorted alphabetically on first name):
 
-- [Lucas Molleman](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/peoplePages/molleman): researcher
-- [Piet van den Berg](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/peoplePages/vdBerg): researcher
+- Lucas Molleman: researcher
+- Piet van den Berg: researcher
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl): programming
 
 [GTST](gtst.md) started on the 9th of May 2011 and formally ended at the 27th of

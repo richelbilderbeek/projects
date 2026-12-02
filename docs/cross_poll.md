@@ -9,10 +9,10 @@ between two crop field.
 [CrossPoll](cross_poll.md) has been developed by (sorted alphabetically on first
 name):
 
-- [Franjo Weissing](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/peoplePages/franjoPage) (Head of [the Theoretical Biology group](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/theoreticalbiology/index)): expert advice
-- [Kuke Bijlsma](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/evolutionarygenetics/people/kuke) (Head of the population and conservation genetics research programme of [the Evolutionary Genetics Group](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/evolutionarygenetics/index)): expert advice
+- Franjo Weissing (Head of the Theoretical Biology group): expert advice
+- Kuke Bijlsma (Head of the population and conservation genetics research programme of the Evolutionary Genetics Group): expert advice
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl): programming
-- [Willemien Smith-Kleefsman](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/evolutionarygenetics/people/cv/smithkleefsman) (PhD at [the Evolutionary Genetics Group](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/evolutionarygenetics/index)): literature
+- Willemien Smith-Kleefsman (PhD at the Evolutionary Genetics Group): literature
 
 Because the licence of [CrossPoll](cross_poll.md) is in hands of the
 [COGEM](http://www.cogem.net/), I cannot give the source code. Also have I been

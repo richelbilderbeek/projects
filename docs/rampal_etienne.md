@@ -18,8 +18,8 @@ program to, relative to Mr X:
 [The Rampal Etienne Project](rampal_etienne.md) has been developed by (sorted
 alphabetically on first name):
 
-- [Rampal
-  Etienne](http://www.rug.nl/biologie/onderzoek/onderzoekgroepen/cocon/people/etienne/index):
+- Rampal
+  Etienne:
   researcher
 - [Richel Bilderbeek](http://www.richelbilderbeek.nl/): programming
 
